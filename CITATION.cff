@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "German Lecture Lists"
+version: "2026-12"
+date-released: "2026-12-11"
+url: "https://jchatterjee299.github.io/German-Lecture-Lists/"
+authors:
+  - family-names: "Chatterjee"
+    given-names: "Jacob Donald"
+    affiliation: "New College, Oxford"
+abstract: "Courses announced in the printed lecture lists of universities in the German lands, 1548–1785, with the teacher, the subject, any book named, the entry as it was printed, and a link to the page image. The evidence is fullest for ethics and natural law."
+keywords:
+  - "lecture lists"
+  - "Vorlesungsverzeichnisse"
+  - "German universities"
+  - "history of universities"
+  - "moral philosophy"
+  - "natural law"
+  - "textbooks"
